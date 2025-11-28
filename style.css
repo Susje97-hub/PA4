@@ -1,0 +1,90 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Poppins';
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background: linear-gradient(135deg, #faf7ed, #fda085);
+    font-family: 'Poppins', sans-serif;
+}
+
+header{
+    text-align:center;
+    padding:2rem;
+}
+
+.title{
+    font-size:3.5rem;
+    animation: titulo 3s infinite alternate;
+}
+
+@keyframes titulo{
+    0%{transform:scale(1);}
+    100%{transform:scale(1.1); color:#673c0f;}
+}
+
+#banner{
+    width:100%;
+    height:300px;
+    overflow:hidden;
+    position:relative;
+}
+
+#banner img{
+    width:100%;
+    height:100%;
+    object-fit:cover;
+    position:absolute;
+    opacity:0;
+    transition:opacity 1s;
+}
+
+#banner .active{
+    opacity:1;
+}
+
+.columnas{
+    display:flex;
+    padding:2rem;
+    gap:2rem;
+}
+
+.columnas div{
+    flex:1;
+    background:white;
+    padding:1rem;
+    border-radius:10px;
+    text-align:center;
+}
+
+.columnas img{
+    width:100%;
+    border-radius:10px;
+}
+
+input, button{
+    width:100%;
+    padding:10px;
+    margin:8px 0;
+}
+
+button{
+    background:#673c0f;
+    color:white;
+    border:none;
+    cursor:pointer;
+    border-radius:6px;
+}
+
+footer{
+    background:#673c0f;
+    color:white;
+    padding:1rem;
+    text-align:center;
+}
+
+footer a{color:white;}
